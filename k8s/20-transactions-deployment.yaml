@@ -20,7 +20,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: transactions
-          image: ghcr.io/rrcw2025jashan/module_6_part3-transactions:eeac98a50ade11f6de603eb6e6360e29c0b55968
+          image: ghcr.io/rrcw2025jashan/module_6_part3-transactions:38045f2cc915116f65b6fe7a88504d3b40d31f0e
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
